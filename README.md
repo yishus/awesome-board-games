@@ -24,6 +24,7 @@
 - [Boîte à jeux](https://www.boiteajeux.net/)
 
 ### Games
+- [CheckersClub](https://checkersclub.com/) - Checkers / draughts
 - [treachery.online](https://treachery.online) - Dune
 - [Terra Mystica](https://terra.snellman.net/)
 - [Dominion](https://dominion.games)
